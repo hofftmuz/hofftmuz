@@ -4,7 +4,7 @@
 
 [![Solved.ac Profile](http://mazassumnida.wtf/api/v2/generate_badge?boj=h_offthatmuz)](https://solved.ac/h_offthatmuz)
 
-[![Baekjoon](https://img.shields.io/badge/Baekjoon-h__offthatmuz-0076C0?style=flat-square)](https://www.acmicpc.net/user/h_offthatmuz) [![Programmers](https://img.shields.io/badge/Programmers-Python-1E1E23?style=flat-square)](https://github.com/hofftmuz/baekjoon-coding-tests) [![Solutions](https://img.shields.io/badge/Solutions-baekjoon--coding--tests-181717?style=flat-square&logo=github)](https://github.com/hofftmuz/baekjoon-coding-tests)
+[![Baekjoon](https://img.shields.io/badge/Baekjoon-h__offthatmuz-0076C0?style=flat-square)](https://www.acmicpc.net/user/h_offthatmuz) [![Programmers](https://img.shields.io/badge/Programmers-Python-1E1E23?style=flat-square)](https://github.com/hofftmuz/coding-test) [![Solutions](https://img.shields.io/badge/Solutions-coding--test-181717?style=flat-square&logo=github)](https://github.com/hofftmuz/coding-test)
 
 ### GitHub Stats
 
